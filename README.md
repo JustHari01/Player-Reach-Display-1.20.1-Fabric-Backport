@@ -14,4 +14,3 @@ Choose HUD position, scale, distance color bands and entity filters. Keep the la
 
 Use Gradle 8.14.3 and JDK 21. Run gradle build. The JAR in build/libs targets Java 17.
 
-AI tools assisted with the backport, testing, icon design and documentation.
